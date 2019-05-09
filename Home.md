@@ -1,3 +1,8 @@
+# Aprendizado
+
+O projeto foi elaborado utilizando o padrão arquitetural MVC.
+
+Utilizamos o ESLint para manter um desenvolvimento padronizado.
 
 # Pacotes
 
